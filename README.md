@@ -5,6 +5,7 @@ An interactive **n x n maze explorer written in pure Python** that solves the sa
 Walk through the maze yourself with the arrow keys, ask for a hint from any of the three algorithms, and watch live statistics show how many cells each one had to visit.
 
 
+
 ## Features
 
 - Variable grid size from **4x4 up to 25x25**, with a new random maze on demand
