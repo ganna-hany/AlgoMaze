@@ -6,6 +6,7 @@ Walk through the maze yourself with the arrow keys, ask for a hint from any of t
 
 
 
+
 ## Features
 
 - Variable grid size from **4x4 up to 25x25**, with a new random maze on demand
