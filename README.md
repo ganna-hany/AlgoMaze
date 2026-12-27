@@ -80,10 +80,8 @@ A*  -> moves: 6, visited cells: 7,  path: [...]
 
 ```
 AlgoMaze/
-├── Maze.py        # Algorithms and maze generation (no GUI code)
+├── Maze.py        # Algorithms and maze generation 
 ├── Maze_UI.py     # tkinter interface
-├── docs/
-│   └── screenshot.png
 └── README.md
 ```
 
